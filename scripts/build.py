@@ -209,7 +209,9 @@ print(f'{len(photos)} photos, {len(places)} places -> site/')
 shell = ['./', 'index.html', 'data.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png']
 small = [f'img/s/{p["id"]}.avif' for p in photos] + [f'img/xs/{p["id"]}.avif' for p in photos]
 h = hashlib.sha256()
-for f in shell[1:] + small + [f'img/{p["id"]}.jpg' for p in photos]:
+# the story page's own files are part of the version, so a change there refreshes the cache too
+story = sorted(os.path.relpath(os.path.join(d, n), OUT) for d, _, ns in os.walk(os.path.join(OUT, 'story')) for n in ns)
+for f in shell[1:] + small + [f'img/{p["id"]}.jpg' for p in photos] + story:
     h.update(open(os.path.join(OUT, f), 'rb').read())
 sw = open(os.path.join(ROOT, 'scripts', 'sw-template.js')).read()
 sw = sw.replace('__VERSION__', h.hexdigest()[:10]).replace('__PRECACHE__', json.dumps(shell + small))

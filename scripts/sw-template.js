@@ -24,7 +24,9 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin) return
   // pages: network first so updates show up, cache when offline
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then((r) => (caches.open(CACHE).then((c) => c.put('./', r.clone())), r)).catch(() => caches.match('./')))
+    // cache each page under its own URL, so the story page never replaces the journal offline
+    e.respondWith(fetch(req).then((r) => { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); return r })
+      .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('./'))))
     return
   }
   // everything else: cache first, fill the cache as photos are opened

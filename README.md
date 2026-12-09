@@ -28,6 +28,7 @@ A photo journal of Thanksgiving week in New York, rebuilt page by page from a no
 | **Play the trip** | The map flies from stop to stop and draws each day's route as it goes. |
 | **Day by day** | The notebook, transcribed, next to the best photos from each day. |
 | **Time of day** | A slider in the top bar runs from dawn to midnight: the colors follow the light that week (sunset was 4:31) and the map rings the places we were at around that time. |
+| **The story** | [A second, scroll-driven version](https://noahymurphy-ctrl.github.io/NYC/story/) of the trip: preloader, split-flap board, stacked rain photos, a curtain slider and a closing fly-through, tuned to stay smooth on iPhone. |
 | **Anywhere** | Swipe-through photo viewer, HDR photos on HDR screens, works offline. |
 
 ## The days
@@ -57,6 +58,7 @@ Plain HTML, CSS and JavaScript with no framework. The site is generated from the
 
 ```
 site/      the published website (served as-is by GitHub Pages)
+site/story the scroll story: built in the browser from site/data.js, with GSAP and Annnimate components vendored
 data/      notebook transcription (INDEX.md, trip.json), notebook pages, trip photos, map outlines
 scripts/   tools that rebuild site/ from data/
 ```

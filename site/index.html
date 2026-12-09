@@ -231,6 +231,10 @@ section { scroll-margin-top: 60px; }
 .ctl svg { width: 14px; height: 14px; }
 .play { height: 34px; padding: 0 14px 0 11px; border-radius: 999px; background: var(--ink); color: var(--land); font-size: 13px; font-weight: 500; display: inline-flex; align-items: center; gap: 7px; }
 .play svg { width: 12px; height: 12px; }
+.story-link { display: inline-flex; align-items: center; gap: 8px; margin: 2px 0 22px; height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink); font-size: 13px; font-weight: 500; text-decoration: none; transition: background .3s var(--ease), color .3s var(--ease); }
+.story-link span { transition: transform .4s var(--ease); }
+.story-link:hover { background: var(--ink); color: var(--land); }
+.story-link:hover span { transform: translateX(3px); }
 .pin.ahead { opacity: .28; }
 .trail path { fill: none; stroke: var(--ink); stroke-linecap: round; }
 
@@ -467,6 +471,7 @@ footer .sig { font-family: var(--serif); font-size: clamp(38px, 5.5vw, 60px); li
         <div class="meta">November 24 – 28, 2026 · Thanksgiving week</div>
         <h1 class="title" id="title" aria-label="New York">New York</h1>
         <p class="lede">Five days, one pocket notebook, and a lot of walking.</p>
+        <a class="story-link" href="story/">Read it as a story <span aria-hidden="true">→</span></a>
         <div class="stats" id="stats"></div>
       </div>
       <div class="strip-wrap">

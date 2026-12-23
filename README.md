@@ -1,4 +1,4 @@
-<a href="https://noahymurphy-ctrl.github.io/NYC/">
+<a href="https://noah9962.github.io/NYC/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.jpg">
     <img alt="New York, November 24–28, 2026" src=".github/readme/banner-light.jpg" width="100%">
@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://noahymurphy-ctrl.github.io/NYC/"><b>Open the journal →</b></a>
+  <a href="https://noah9962.github.io/NYC/"><b>Open the journal →</b></a>
   &nbsp;·&nbsp; 5 days &nbsp;·&nbsp; 34 places &nbsp;·&nbsp; 107,058 steps &nbsp;·&nbsp; 1 pocket notebook
 </p>
 

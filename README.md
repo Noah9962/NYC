@@ -1,4 +1,4 @@
-<a href="https://noahymurphy-ctrl.github.io/NYC/">
+<a href="https://noah9962.github.io/NYC/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.jpg">
     <img alt="New York, November 24–28, 2026" src=".github/readme/banner-light.jpg" width="100%">
@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://noahymurphy-ctrl.github.io/NYC/"><b>Open the journal →</b></a>
+  <a href="https://noah9962.github.io/NYC/"><b>Open the journal →</b></a>
   &nbsp;·&nbsp; 5 days &nbsp;·&nbsp; 34 places &nbsp;·&nbsp; 107,058 steps &nbsp;·&nbsp; 1 pocket notebook
 </p>
 
@@ -28,7 +28,7 @@ A photo journal of Thanksgiving week in New York, rebuilt page by page from a no
 | **Play the trip** | The map flies from stop to stop and draws each day's route as it goes. |
 | **Day by day** | The notebook, transcribed, next to the best photos from each day. |
 | **Time of day** | A slider in the top bar runs from dawn to midnight: the colors follow the light that week (sunset was 4:31) and the map rings the places we were at around that time. |
-| **The story** | [A second, scroll-driven version](https://noahymurphy-ctrl.github.io/NYC/story/) of the trip: preloader, split-flap board, stacked rain photos, a curtain slider and a closing fly-through, tuned to stay smooth on iPhone. |
+| **The story** | [A second, scroll-driven version](https://noah9962.github.io/NYC/story/) of the trip: preloader, split-flap board, stacked rain photos, a curtain slider and a closing fly-through, tuned to stay smooth on iPhone. |
 | **Anywhere** | Swipe-through photo viewer, HDR photos on HDR screens, works offline. |
 
 ## The days
